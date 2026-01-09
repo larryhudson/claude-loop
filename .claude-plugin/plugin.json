@@ -5,8 +5,5 @@
   "author": {
     "name": "Larry Hudson"
   },
-  "repository": {
-    "type": "git",
-    "url": "https://github.com/larryhudson/claude-loop"
-  }
+  "repository": "https://github.com/larryhudson/claude-loop"
 }
