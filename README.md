@@ -15,13 +15,22 @@ It operates without human intervention, making it perfect for working through a 
 
 ## Installation
 
-### Option 1: Clone the repository
+### Option 1: Install from marketplace (recommended)
+
+Add the marketplace and install the plugin:
+
+```
+/plugin marketplace add larryhudson/claude-loop
+/plugin install claude-loop@claude-loop-marketplace
+```
+
+### Option 2: Clone the repository
 
 ```bash
 git clone https://github.com/larryhudson/claude-loop.git ~/github.com/larryhudson/claude-loop
 ```
 
-### Option 2: Use as a Claude Code plugin
+Then use as a plugin:
 
 ```bash
 claude --plugin-dir ~/github.com/larryhudson/claude-loop

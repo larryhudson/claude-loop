@@ -1,0 +1,18 @@
+{
+  "name": "claude-loop-marketplace",
+  "owner": {
+    "name": "Larry Hudson"
+  },
+  "metadata": {
+    "description": "Plugin marketplace for Claude Loop - autonomous Claude Code task execution"
+  },
+  "plugins": [
+    {
+      "name": "claude-loop",
+      "source": "./",
+      "description": "Autonomous Claude loop for working through tasks and plans",
+      "category": "automation",
+      "tags": ["autonomous", "loop", "tasks", "planning", "workflow"]
+    }
+  ]
+}
