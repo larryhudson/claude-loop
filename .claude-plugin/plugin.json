@@ -1,0 +1,12 @@
+{
+  "name": "claude-loop",
+  "description": "Autonomous Claude loop for working through tasks and plans",
+  "version": "1.0.0",
+  "author": {
+    "name": "Larry Hudson"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/larryhudson/claude-loop"
+  }
+}
